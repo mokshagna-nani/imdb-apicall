@@ -1,0 +1,11 @@
+.footer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    color:white;
+    padding:15px;
+    font-family:Arial;
+    letter-spacing:1px;
+    font-size:14px;
+}

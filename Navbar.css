@@ -1,0 +1,13 @@
+.nav{
+    text-align: center;
+    background:#111;
+    color: white;
+    gap:0px;
+    font-family:Arial;
+    letter-spacing:1px;
+    font-size: 20px;
+    padding: 10px;
+}
+#p1{
+    color:#f4b109;
+}
